@@ -1,0 +1,6 @@
+{
+  "appId": "com.lyricflow.studio",
+  "appName": "LyricFlow",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
